@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="26.0.1" class="java.beans.XMLDecoder">
+ <object class="java.util.ArrayList">
+  <void method="add">
+   <object class="model.Payment">
+    <void property="chargeId">
+     <int>2</int>
+    </void>
+    <void property="id">
+     <int>1</int>
+    </void>
+    <void property="paymentDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Payment">
+    <void property="chargeId">
+     <int>6</int>
+    </void>
+    <void property="id">
+     <int>2</int>
+    </void>
+    <void property="paymentDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Payment">
+    <void property="chargeId">
+     <int>4</int>
+    </void>
+    <void property="id">
+     <int>3</int>
+    </void>
+    <void property="paymentDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>

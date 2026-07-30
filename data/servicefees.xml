@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="26.0.1" class="java.beans.XMLDecoder">
+ <object class="java.util.ArrayList">
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Phí quản lý</string>
+    </void>
+    <void property="id">
+     <int>1</int>
+    </void>
+    <void property="unit">
+     <string>m²</string>
+    </void>
+    <void property="unitPrice">
+     <double>8000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Điện</string>
+    </void>
+    <void property="id">
+     <int>2</int>
+    </void>
+    <void property="unit">
+     <string>kWh</string>
+    </void>
+    <void property="unitPrice">
+     <double>3500.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Nước</string>
+    </void>
+    <void property="id">
+     <int>3</int>
+    </void>
+    <void property="unit">
+     <string>m³</string>
+    </void>
+    <void property="unitPrice">
+     <double>20000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Gửi xe máy</string>
+    </void>
+    <void property="id">
+     <int>4</int>
+    </void>
+    <void property="unit">
+     <string>Xe</string>
+    </void>
+    <void property="unitPrice">
+     <double>100000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Gửi ô tô</string>
+    </void>
+    <void property="id">
+     <int>5</int>
+    </void>
+    <void property="unit">
+     <string>Xe</string>
+    </void>
+    <void property="unitPrice">
+     <double>1200000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Internet</string>
+    </void>
+    <void property="id">
+     <int>6</int>
+    </void>
+    <void property="unit">
+     <string>Tháng</string>
+    </void>
+    <void property="unitPrice">
+     <double>250000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Phí vệ sinh</string>
+    </void>
+    <void property="id">
+     <int>7</int>
+    </void>
+    <void property="unit">
+     <string>Tháng</string>
+    </void>
+    <void property="unitPrice">
+     <double>100000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Phí bảo trì</string>
+    </void>
+    <void property="id">
+     <int>8</int>
+    </void>
+    <void property="unit">
+     <string>Tháng</string>
+    </void>
+    <void property="unitPrice">
+     <double>150000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.ServiceFee">
+    <void property="feeName">
+     <string>Tiền Nhà</string>
+    </void>
+    <void property="id">
+     <int>9</int>
+    </void>
+    <void property="unit">
+     <string>Tháng</string>
+    </void>
+    <void property="unitPrice">
+     <double>3000000.0</double>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>

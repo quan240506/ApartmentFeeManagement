@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="26.0.1" class="java.beans.XMLDecoder">
+ <object class="java.util.ArrayList">
+  <void method="add">
+   <object class="model.Charge">
+    <void property="apartmentId">
+     <int>101</int>
+    </void>
+    <void property="createdDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="dueDate">
+     <object class="java.util.Date">
+      <long>1786640400000</long>
+     </object>
+    </void>
+    <void property="id">
+     <int>1</int>
+    </void>
+    <void property="quantity">
+     <double>25.0</double>
+    </void>
+    <void property="serviceFeeId">
+     <int>1</int>
+    </void>
+    <void property="status">
+     <string>Chưa thanh toán</string>
+    </void>
+    <void property="totalAmount">
+     <double>200000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Charge">
+    <void property="apartmentId">
+     <int>102</int>
+    </void>
+    <void property="createdDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="dueDate">
+     <object class="java.util.Date">
+      <long>1786640400000</long>
+     </object>
+    </void>
+    <void property="id">
+     <int>2</int>
+    </void>
+    <void property="quantity">
+     <double>1.0</double>
+    </void>
+    <void property="serviceFeeId">
+     <int>5</int>
+    </void>
+    <void property="status">
+     <string>Đã thanh toán</string>
+    </void>
+    <void property="totalAmount">
+     <double>1200000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Charge">
+    <void property="apartmentId">
+     <int>202</int>
+    </void>
+    <void property="createdDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="dueDate">
+     <object class="java.util.Date">
+      <long>1786640400000</long>
+     </object>
+    </void>
+    <void property="id">
+     <int>3</int>
+    </void>
+    <void property="quantity">
+     <double>66.0</double>
+    </void>
+    <void property="serviceFeeId">
+     <int>2</int>
+    </void>
+    <void property="status">
+     <string>Chưa thanh toán</string>
+    </void>
+    <void property="totalAmount">
+     <double>231000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Charge">
+    <void property="apartmentId">
+     <int>202</int>
+    </void>
+    <void property="createdDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="dueDate">
+     <object class="java.util.Date">
+      <long>1786640400000</long>
+     </object>
+    </void>
+    <void property="id">
+     <int>4</int>
+    </void>
+    <void property="quantity">
+     <double>1.0</double>
+    </void>
+    <void property="serviceFeeId">
+     <int>1</int>
+    </void>
+    <void property="status">
+     <string>Đã thanh toán</string>
+    </void>
+    <void property="totalAmount">
+     <double>8000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Charge">
+    <void property="apartmentId">
+     <int>102</int>
+    </void>
+    <void property="createdDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="dueDate">
+     <object class="java.util.Date">
+      <long>1788022800000</long>
+     </object>
+    </void>
+    <void property="id">
+     <int>5</int>
+    </void>
+    <void property="quantity">
+     <double>1.0</double>
+    </void>
+    <void property="serviceFeeId">
+     <int>9</int>
+    </void>
+    <void property="status">
+     <string>Chưa thanh toán</string>
+    </void>
+    <void property="totalAmount">
+     <double>3000000.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Charge">
+    <void property="apartmentId">
+     <int>101</int>
+    </void>
+    <void property="createdDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="dueDate">
+     <object class="java.util.Date">
+      <long>1786640400000</long>
+     </object>
+    </void>
+    <void property="id">
+     <int>6</int>
+    </void>
+    <void property="quantity">
+     <double>107.2</double>
+    </void>
+    <void property="serviceFeeId">
+     <int>2</int>
+    </void>
+    <void property="status">
+     <string>Đã thanh toán</string>
+    </void>
+    <void property="totalAmount">
+     <double>375200.0</double>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Charge">
+    <void property="apartmentId">
+     <int>101</int>
+    </void>
+    <void property="createdDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="dueDate">
+     <object class="java.util.Date">
+      <long>1788022800000</long>
+     </object>
+    </void>
+    <void property="id">
+     <int>7</int>
+    </void>
+    <void property="quantity">
+     <double>1.0</double>
+    </void>
+    <void property="serviceFeeId">
+     <int>9</int>
+    </void>
+    <void property="status">
+     <string>Chưa thanh toán</string>
+    </void>
+    <void property="totalAmount">
+     <double>3000000.0</double>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>

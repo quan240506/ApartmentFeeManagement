@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<java version="26.0.1" class="java.beans.XMLDecoder">
+ <object class="java.util.ArrayList">
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>101</string>
+    </void>
+    <void property="area">
+     <double>120.0</double>
+    </void>
+    <void property="floor">
+     <int>1</int>
+    </void>
+    <void property="id">
+     <int>1</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Đặng Minh Quân</string>
+    </void>
+    <void property="status">
+     <string>Đang ở</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>102</string>
+    </void>
+    <void property="area">
+     <double>75.0</double>
+    </void>
+    <void property="floor">
+     <int>1</int>
+    </void>
+    <void property="id">
+     <int>2</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Trần Thị Bình</string>
+    </void>
+    <void property="status">
+     <string>Đang ở</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>201</string>
+    </void>
+    <void property="area">
+     <double>90.0</double>
+    </void>
+    <void property="floor">
+     <int>2</int>
+    </void>
+    <void property="id">
+     <int>3</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Lê Minh Hoàng</string>
+    </void>
+    <void property="status">
+     <string>Còn trống</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>202</string>
+    </void>
+    <void property="area">
+     <double>60.0</double>
+    </void>
+    <void property="floor">
+     <int>2</int>
+    </void>
+    <void property="id">
+     <int>4</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Phạm Thu Hà</string>
+    </void>
+    <void property="status">
+     <string>Đang ở</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>301</string>
+    </void>
+    <void property="area">
+     <double>88.0</double>
+    </void>
+    <void property="floor">
+     <int>3</int>
+    </void>
+    <void property="id">
+     <int>5</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Đỗ Quốc Huy</string>
+    </void>
+    <void property="status">
+     <string>Đang sửa chữa</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>302</string>
+    </void>
+    <void property="area">
+     <double>75.0</double>
+    </void>
+    <void property="floor">
+     <int>3</int>
+    </void>
+    <void property="id">
+     <int>6</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Nguyễn Hải Nam</string>
+    </void>
+    <void property="status">
+     <string>Còn trống</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>401</string>
+    </void>
+    <void property="area">
+     <double>120.0</double>
+    </void>
+    <void property="floor">
+     <int>4</int>
+    </void>
+    <void property="id">
+     <int>7</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Hoàng Mai Anh</string>
+    </void>
+    <void property="status">
+     <string>Đang ở</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>402</string>
+    </void>
+    <void property="area">
+     <double>110.0</double>
+    </void>
+    <void property="floor">
+     <int>4</int>
+    </void>
+    <void property="id">
+     <int>8</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Trịnh Văn Phúc</string>
+    </void>
+    <void property="status">
+     <string>Đang ở</string>
+    </void>
+   </object>
+  </void>
+  <void method="add">
+   <object class="model.Apartment">
+    <void property="apartmentCode">
+     <string>B101</string>
+    </void>
+    <void property="area">
+     <double>100.0</double>
+    </void>
+    <void property="floor">
+     <int>1</int>
+    </void>
+    <void property="id">
+     <int>9</int>
+    </void>
+    <void property="moveInDate">
+     <object class="java.util.Date">
+      <long>1785344400000</long>
+     </object>
+    </void>
+    <void property="ownerName">
+     <string>Phạm Thu Hương</string>
+    </void>
+    <void property="status">
+     <string>Đang ở</string>
+    </void>
+   </object>
+  </void>
+ </object>
+</java>
