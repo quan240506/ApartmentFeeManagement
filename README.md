@@ -1,14 +1,17 @@
 
 
- Giới thiệu
+ ## Giới thiệu
 
 Apartment Fee Management là phần mềm quản lý thu phí dịch vụ căn hộ được xây dựng bằng ngôn ngữ Java nhằm hỗ trợ ban quản lý chung cư trong việc quản lý thông tin căn hộ, các loại phí dịch vụ, lập khoản thu, thanh toán và thống kê doanh thu.
 
 Phần mềm giúp đơn giản hóa quy trình quản lý, giảm sai sót khi tính phí và theo dõi tình trạng thanh toán của từng căn hộ.
 
 ---
-
- Chức năng chính
+  ## Tài khoản đăng nhập
+  Tài khoản:admin
+  Mật khẩu:123456
+ 
+ ## Chức năng chính
 
 - Đăng nhập hệ thống
 - Quản lý căn hộ
@@ -21,7 +24,7 @@ Phần mềm giúp đơn giản hóa quy trình quản lý, giảm sai sót khi 
 
 ---
 
- Công nghệ sử dụng
+ ## Công nghệ sử dụng
 
 - Java
 - Java Swing
