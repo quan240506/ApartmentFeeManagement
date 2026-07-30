@@ -114,6 +114,5 @@ Dữ liệu của hệ thống được lưu dưới dạng các tệp XML:
 **Đặng Minh Quân**
 **Lương Đức Toản**
 **Vũ Đình Mạnh**
-Sinh viên ngành Công nghệ thông tin
-
-Đồ án môn Lập trình hướng đối tượng (Java)
+Sinh viên Đại học Phenikaa
+Bài tập lớn môn Lập trình hướng đối tượng
